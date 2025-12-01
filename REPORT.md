@@ -13,16 +13,16 @@ The system follows a client-server architecture:
 
 ```mermaid
 graph TD
-    User[User] -->|Types Password| UI[Frontend UI (HTML/JS)]
-    UI -->|POST /api/analyze| API[Flask API]
-    API -->|Calculate Entropy| Entropy[Entropy Logic]
-    API -->|Detect Patterns| Patterns[Pattern Detection]
-    API -->|Generate Suggestions| Suggestions[Suggestion Logic]
-    Entropy --> Result[Analysis Result]
+    User[User] -->|Types Password| UI["Frontend UI (HTML/JS)"]
+    UI -->|"POST /api/analyze"| API["Flask API"]
+    API -->|"Calculate Entropy"| Entropy["Entropy Logic"]
+    API -->|"Detect Patterns"| Patterns["Pattern Detection"]
+    API -->|"Generate Suggestions"| Suggestions["Suggestion Logic"]
+    Entropy --> Result["Analysis Result"]
     Patterns --> Result
     Suggestions --> Result
-    Result -->|JSON Response| UI
-    UI -->|Display Score & Feedback| User
+    Result -->|"JSON Response"| UI
+    UI -->|"Display Score & Feedback"| User
 ```
 
 ## 3. Data Flow
