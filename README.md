@@ -2,7 +2,7 @@
 
 A modern, premium-looking web application to analyze the strength of your passwords. It calculates entropy, detects common patterns, and provides actionable suggestions to improve security.
 
-![Screenshot](file:///C:/Users/Thushara/.gemini/antigravity/brain/e0874858-a18f-42f6-8209-4239103a7463/app_preview_1764627753434.png)
+![Screenshot](app_preview.png)
 
 ## Architecture Diagram (ER Diagram)
 
